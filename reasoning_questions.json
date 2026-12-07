@@ -1,0 +1,5678 @@
+[
+  {
+    "id": "Q1",
+    "section": "Data Sufficiency & Interpretation",
+    "topic": "Data Sufficiency",
+    "question": "I. P and Q are sisters.\n\nII. Q's husband is the brother of B's husband.  [Data Sufficiency]\n\n1. Statement I alone is sufficient, but statement II alone is not sufficient\n\n2. Statement II alone is sufficient, but statement I alone is not sufficient\n\n3. Either I or II is sufficient\n\n4. Data in both the statements together are not sufficient\n\n5. Both I and II are needed",
+    "options": [
+      {
+        "text": "Statement I alone is sufficient, but statement II alone is not sufficient",
+        "isCorrect": true
+      },
+      {
+        "text": "Statement II alone is sufficient, but statement I alone is not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Data in both the statements together are not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are needed",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Data Sufficiency. Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q2",
+    "section": "Data Sufficiency & Interpretation",
+    "topic": "Data Sufficiency",
+    "question": "I. Buses for Delhi leave after every 30 minutes, until 11 pm.\n\nII. 20 minutes ago, a bus has left for Delhi.  [Data Sufficiency]\n\n1. Statement I alone is sufficient, but statement II alone is not sufficient\n\n2. Statement II alone is sufficient, but statement I alone is not sufficient\n\n3. Either I or II is sufficient\n\n4. Data in both the statements together are not sufficient\n\n5. Both I and II are needed",
+    "options": [
+      {
+        "text": "Statement I alone is sufficient, but statement II alone is not sufficient",
+        "isCorrect": true
+      },
+      {
+        "text": "Statement II alone is sufficient, but statement I alone is not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Data in both the statements together are not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are needed",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Data Sufficiency. Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q3",
+    "section": "Data Sufficiency & Interpretation",
+    "topic": "Data Sufficiency",
+    "question": "I. Sohan left Delhi by train on Wednesday.\n\nII. Sohan stayed in Jaipur for one day and completed his journey in two days.  [Data Sufficiency]\n\n1. Statement I alone is sufficient, but statement II alone is not sufficient\n\n2. Statement II alone is sufficient, but statement I alone is not sufficient\n\n3. Either I or II is sufficient\n\n4. Data in both the statements together are not sufficient\n\n5. Both I and II are needed",
+    "options": [
+      {
+        "text": "Statement I alone is sufficient, but statement II alone is not sufficient",
+        "isCorrect": true
+      },
+      {
+        "text": "Statement II alone is sufficient, but statement I alone is not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Data in both the statements together are not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are needed",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Data Sufficiency. Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q4",
+    "section": "Data Sufficiency & Interpretation",
+    "topic": "Data Sufficiency",
+    "question": "I. It is between March 8 and 10, March 8 being the Wednesday.\n\nII. It is not on Friday.  [Data Sufficiency]\n\n1. Statement I alone is sufficient, but statement II alone is not sufficient\n\n2. Statement II alone is sufficient, but statement I alone is not sufficient\n\n3. Either I or II is sufficient\n\n4. Data in both the statements together are not sufficient\n\n5. Both I and II are needed",
+    "options": [
+      {
+        "text": "Statement I alone is sufficient, but statement II alone is not sufficient",
+        "isCorrect": true
+      },
+      {
+        "text": "Statement II alone is sufficient, but statement I alone is not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Data in both the statements together are not sufficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are needed",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Data Sufficiency. Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q5",
+    "section": "Data Interpretation",
+    "topic": "Data Interpretation",
+    "question": "Interpretation]\n\nA) 28\n\nB) 29\n\nC) 30\n\nD) 31",
+    "options": [
+      {
+        "text": "28",
+        "isCorrect": true
+      },
+      {
+        "text": "29",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      },
+      {
+        "text": "31",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": "The pie chart below shows the number of students in six different schools of a city (values in degrees; Total students = 5400). The table shows the percentage distribution of students by standard (6th to 10th) and division for school D.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q7",
+    "section": "Data Interpretation",
+    "topic": "Data Interpretation",
+    "question": "What is the ratio of number of students in division II in school B's 7th standard to the number of students in division\nIII in school D's 10th standard?  [Data Interpretation]\n\nA) 1:1\n\nB) 5:7\n\nC) 5:6\n\nD) 4:7",
+    "options": [
+      {
+        "text": "1:1",
+        "isCorrect": true
+      },
+      {
+        "text": "5:7",
+        "isCorrect": false
+      },
+      {
+        "text": "5:6",
+        "isCorrect": false
+      },
+      {
+        "text": "4:7",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": "Study the following mixed and table chart carefully. The chart shows the total number of COVID-19 cases registered and the percentage of people who recovered, in four countries – Italy, France, Spain and USA. A second table gives cases per million population for each country.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q8",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A) 348\n\nB) 424\n\nC) 328\n\nD) 358",
+    "options": [
+      {
+        "text": "348",
+        "isCorrect": true
+      },
+      {
+        "text": "424",
+        "isCorrect": false
+      },
+      {
+        "text": "328",
+        "isCorrect": false
+      },
+      {
+        "text": "358",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q9",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A) 3.2\n\nB) 4.1",
+    "options": [
+      {
+        "text": "3.2",
+        "isCorrect": true
+      },
+      {
+        "text": "4.1",
+        "isCorrect": false
+      },
+      {
+        "text": "4.8",
+        "isCorrect": false
+      },
+      {
+        "text": "5.6",
+        "isCorrect": false
+      },
+      {
+        "text": "3 Additional Practice Questions",
+        "isCorrect": false
+      },
+      {
+        "text": "S1. Read the question statement and select the correct option from the given alternatives. Surplus is related to",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "1.S2",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: The government has decided to withdraw all the\nfinancial assistance it has been providing to the Institutes of higher learning and has urged them to become self-\nsufficient. Courses of action: I. These institutes should increase the number of students substantially so as to enable\nthem  to  meet  the  shortfall.  II.  These  institutes  should  rationalise  the  fee  structure  and  also  offer  consultancy\nservices to meet the shortfall.\n\n1. Only course of action I follows.\n\n2. Only course of action II follows.\n\n3. Either course of action I or II follows.\n\n4. Neither course of action I nor II follows. follows.\n\n5. Both courses of action",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either course of action I or II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither course of action I nor II follows. follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both courses of action",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S1",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "then he turns left and walks 6 km. In which direction is he from the starting point?\n\n1. South- West\n\n2. South- East",
+    "options": [
+      {
+        "text": "South- West",
+        "isCorrect": true
+      },
+      {
+        "text": "South- East",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S2",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "and drives 3 km. Then he drives towards west (turning at his right) 3 km. He then turns to his left and drives 2 km.\nFinally he turns to his right and travels 7 km. How far is he from his starting point and in which direction would\nhe be?\n\n1. 10 km, East\n\n2. 9 km, North\n\n3. 8 km, West",
+    "options": [
+      {
+        "text": "10 km, East",
+        "isCorrect": true
+      },
+      {
+        "text": "9 km, North",
+        "isCorrect": false
+      },
+      {
+        "text": "8 km, West",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S3",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "moves 10 yards straight towards South and then turns eastward going upto 50 yards, while Y also comes down\nsouthward and meets X at the same point. How far is Y from his original position?\n\n1. 50 yards\n\n2. 40 yards",
+    "options": [
+      {
+        "text": "50 yards",
+        "isCorrect": true
+      },
+      {
+        "text": "40 yards",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S4",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "side and takes a drive of another 3 km. He then drives towards West (turning to his right) another 3 km. He then\nturns to his left and walks another 2 km. Afterwards, he turns to his right and travels 7 km. How far is he from his\nstarting point and in which direction?\n\n1. 10 km East\n\n2. 9 km North",
+    "options": [
+      {
+        "text": "10 km East",
+        "isCorrect": true
+      },
+      {
+        "text": "9 km North",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S5",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "for 3 km towards west, then she turned towards north and moved 4 km in that direction. How far Renuka is from\nher house?\n\n1. 3 km South\n\n2. 3 km North",
+    "options": [
+      {
+        "text": "3 km South",
+        "isCorrect": true
+      },
+      {
+        "text": "3 km North",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S6",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "direction and then 145 in the anticlockwise direction. Which direction is he facing now?\n\n1. East\n\n2. North",
+    "options": [
+      {
+        "text": "East",
+        "isCorrect": true
+      },
+      {
+        "text": "North",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S7",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "left to cover 20 mts. He again turned left and walked 40 mts. How far is he from his original position?\n\n1. 20 mt\n\n2. 40 mt",
+    "options": [
+      {
+        "text": "20 mt",
+        "isCorrect": true
+      },
+      {
+        "text": "40 mt",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S9",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "B then turned to North and walked 3 km to point C and then turned West and walked 12 km to point D, then again\nturned South and walked 3 km to point E. In which direction is he from his starting point?\n\n1. East\n\n2. South\n\n3. West\n\n4. North",
+    "options": [
+      {
+        "text": "East",
+        "isCorrect": true
+      },
+      {
+        "text": "South",
+        "isCorrect": false
+      },
+      {
+        "text": "West",
+        "isCorrect": false
+      },
+      {
+        "text": "North",
+        "isCorrect": false
+      },
+      {
+        "text": "S10. Select the right option from the given alternatives From a point Shalu starts walking towards North and",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S11",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "after walking 15 m turns to his left and walks 10 m, again he walks 10 m turning to his left and finally walks 22\nm turning to his left and reaches a point 'Q'. How far and in which direction is he from the point 'S'?\n\n1. 15 m South\n\n2. 22 m South East\n\n3. 12 m South",
+    "options": [
+      {
+        "text": "15 m South",
+        "isCorrect": true
+      },
+      {
+        "text": "22 m South East",
+        "isCorrect": false
+      },
+      {
+        "text": "12 m South",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S12",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "turned right and walked another 20 m. Now I turned to my left and walked 10 m and turning to my right I walked\nanother 10 m. Finally I turned to my right and walked 30 m to reach a point 'F'. What is the shortest straight\ndistance between points 'S' and 'F'?\n\n1. 20 m\n\n2. 25 m\n\n3. 30 m",
+    "options": [
+      {
+        "text": "20 m",
+        "isCorrect": true
+      },
+      {
+        "text": "25 m",
+        "isCorrect": false
+      },
+      {
+        "text": "30 m",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S14",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "hand and drives 3 km.Then he drives towards west (turning to his right) 3 km. He then turns to his left and drives\n2 km.Finally he turns to his right and travels 7 km. How far is he from his starting point and in which direction\nwould he be?\n\n1. 10 km East\n\n2. 9 km North\n\n3. 8 km West\n\n4. 5 km West\n\n5. 5 km South",
+    "options": [
+      {
+        "text": "10 km East",
+        "isCorrect": true
+      },
+      {
+        "text": "9 km North",
+        "isCorrect": false
+      },
+      {
+        "text": "8 km West",
+        "isCorrect": false
+      },
+      {
+        "text": "5 km West",
+        "isCorrect": false
+      },
+      {
+        "text": "5 km South",
+        "isCorrect": false
+      },
+      {
+        "text": "S15. Select the right option from the given alternatives Karan starts walking towards south. After walking 15",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S16",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "and travels 2 km and then turns right and travaels 4 km and finally travels 2 km towards the east. What is his\nposition (in horizontal and vertical directions) with reference to the starting point?\n\n1. 4 km to the east, 14 km to the south\n\n2. 14 km to the south, 4 km to the east\n\n3. 18 km to the south, 14 km to the east\n\n4. 18 km to the south, 8 km to the east",
+    "options": [
+      {
+        "text": "4 km to the east, 14 km to the south",
+        "isCorrect": true
+      },
+      {
+        "text": "14 km to the south, 4 km to the east",
+        "isCorrect": false
+      },
+      {
+        "text": "18 km to the south, 14 km to the east",
+        "isCorrect": false
+      },
+      {
+        "text": "18 km to the south, 8 km to the east",
+        "isCorrect": false
+      },
+      {
+        "text": "S17. Select the right option from the given alternatives Smitha moved a distance of 85 m towards south, then",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S19",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "while walking,all at an (internal) angle of 45 degree towards right, right and left.What direction is he facing now?\n\n1. North- East\n\n2. South- East\n\n3. East\n\n4. West",
+    "options": [
+      {
+        "text": "North- East",
+        "isCorrect": true
+      },
+      {
+        "text": "South- East",
+        "isCorrect": false
+      },
+      {
+        "text": "East",
+        "isCorrect": false
+      },
+      {
+        "text": "West",
+        "isCorrect": false
+      },
+      {
+        "text": "S20. Select the right option from the given alternatives Radha is walking towards East.What direction she should",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "2.S21",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "then turns left two times and crawls 15 ft each time . If she started crawling in the westward direction , towards\nwhich direction is she crawling now?\n\n1. East\n\n2. South\n\n3. North\n\n4. West",
+    "options": [
+      {
+        "text": "East",
+        "isCorrect": true
+      },
+      {
+        "text": "South",
+        "isCorrect": false
+      },
+      {
+        "text": "North",
+        "isCorrect": false
+      },
+      {
+        "text": "West",
+        "isCorrect": false
+      },
+      {
+        "text": "S22. Alex goes 15 miles to the south. He turns west and covers 10 miles. He then turns north and covers 5 miles.",
+        "isCorrect": false
+      },
+      {
+        "text": "S23. Ravi leaves for his office in his car. He drives 5 km towards South and then 4 km towards West. He then",
+        "isCorrect": false
+      },
+      {
+        "text": "S24. Faizal is standing at point A facing North. He walks 15 meters to his left and takes an about turn and walks",
+        "isCorrect": false
+      },
+      {
+        "text": "S25. Suneeta moves a distance of 9 meters towards East. She then moves towards South and travels a distance",
+        "isCorrect": false
+      },
+      {
+        "text": "S26. A girl is facing towards West. She turns 45 in the clockwise direction and then 135 in the anticlockwise",
+        "isCorrect": false
+      },
+      {
+        "text": "S27. Meeru has lost her way home and was standing 25 meters away from her house in the south-west direction.",
+        "isCorrect": false
+      },
+      {
+        "text": "S28. A player “X” stands 50 yards away from “Y” in the West. He moves 10 yards straight towards South and",
+        "isCorrect": false
+      },
+      {
+        "text": "S29. Somya is standing at point A facing East. She walks 30 meters towards her right and takes a left turn to",
+        "isCorrect": false
+      },
+      {
+        "text": "S30. Rahul is facing South. He walks straight for 15 meters and turns left and walks 25 meters, then turns left",
+        "isCorrect": false
+      },
+      {
+        "text": "S31. A baby crawls 8 feet towards west and then 8 feet towards north. It then moves 14 feet towards east. How",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q11",
+    "section": "Syllogism",
+    "topic": "Syllogism",
+    "question": "I) All boots are slippers\n\nII) No slipper is a shoe\n\nConclusions:\n\nI. Some boots are caps.\n\nII. All slippers are boots.\n\nIII. Some caps are slippers.\n\nIV. All boots are slippers.  [Syllogism]\n\n1. Only I follows\n\n2. Either I or II or III\n\n3. Only IV follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Either I or II or III",
+        "isCorrect": false
+      },
+      {
+        "text": "Only IV follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q15",
+    "section": "Logical Combinations",
+    "topic": "Logical Combinations",
+    "question": "A. The newt is an amphibian.\n\nB. Amphibians can live on land and in water.\n\nC. The newt is not an amphibian.\n\nD. The newt lives on land and in water\n\nE. Amphibians can live on land.\n\nF. The newt cannot survive on land.  [Logical Combinations]\n\na) ABD, BFC\n\nb) ACD, BEF",
+    "options": [
+      {
+        "text": "ABD, BFC",
+        "isCorrect": true
+      },
+      {
+        "text": "ACD, BEF",
+        "isCorrect": false
+      },
+      {
+        "text": "BCD, AFE",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "CBD, FAE",
+        "isCorrect": false
+      },
+      {
+        "text": "BCD, AEF",
+        "isCorrect": false
+      },
+      {
+        "text": "ACB, EDF",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q21",
+    "section": "Syllogism",
+    "topic": "Syllogism",
+    "question": "Conclusions: A. Some poets are trees. B. Some trees are goats.  [Syllogism]\n\n(A) If only (A) conclusion follows\n\n(B) If only (B) conclusion follows\n\n(C) If either (A) or (B) follows\n\n(D) If neither (A) nor (B) follows",
+    "options": [
+      {
+        "text": "Conclusion I only",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclusion II only",
+        "isCorrect": false
+      },
+      {
+        "text": "Both the conclusions follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or conclusion II",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q23",
+    "section": "Syllogism",
+    "topic": "Syllogism",
+    "question": "dancers.\n\nConclusion I: Some painters can be rappers. Conclusion II: All singers can be dancers.  [Syllogism]\n\na) Conclusion I only\n\nb) Conclusion II only\n\nc) Both the conclusions follow",
+    "options": [
+      {
+        "text": "Conclusion I only",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclusion II only",
+        "isCorrect": false
+      },
+      {
+        "text": "Both the conclusions follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or conclusion II",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q24",
+    "section": "Syllogism",
+    "topic": "Syllogism",
+    "question": "bowlers are all rounders.\n\nConclusion I: All batsmen being all rounders is not a possibility. Conclusion II: No wicket keeper is an all rounder.\n[Syllogism]\n\na) Conclusion I only\n\nb) Conclusion II only\n\nc) Both the conclusions follow",
+    "options": [
+      {
+        "text": "Conclusion I only",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclusion II only",
+        "isCorrect": false
+      },
+      {
+        "text": "Both the conclusions follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or conclusion II",
+        "isCorrect": false
+      },
+      {
+        "text": "3 Additional Practice Questions",
+        "isCorrect": false
+      },
+      {
+        "text": "S1. The question contains some statements followed by some conclusions.Decide which of the given conclusions",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S3",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow from the given statements, disregarding commonly known facts. Statements P: Some children are\nadults. Q: Some adults are not old Conclusions I. Some children are not old. II. Some children are old.\n\n1. Only conclusion I follows\n\n2. Only conclusion II follows",
+    "options": [
+      {
+        "text": "Only conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S4",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow from the given statements, disregarding commonly known facts. Statements P: Some bags are hot.\nQ: All hots are cakes. Conclusions I. All cakes are bags. II. Some bags are cakes.\n\n1. Only conclusion I follows.\n\n2. Only conclusion II follows",
+    "options": [
+      {
+        "text": "Only conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S5",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow from the given statements, disregarding commonly known facts. Statements P: All doctors are\nsurgeons. Q: Some chemists are doctors Conclusions I. Some chemists are surgeons. II. All surgeons are chemists.\n\n1. only conclusion I follows.\n\n2. only conclusion II follows",
+    "options": [
+      {
+        "text": "only conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "only conclusion II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S6",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow from the given statements, disregarding commonly known facts. Statements (a) No vest is shirt.\n(b) All shirts are jackets. Conclusions I. All vests are jackets. II. No vest is a jacket. III. Some jackets are shirts.\nIV. All jackets are shirts.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Only III follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S7",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow from the given statements, disregarding commonly known facts. Statements (a) Some officers are\nhonest.  (b)  Reddy  is an  officer.  Conclusions  I.  Some  officers  are  dishonest.  II.  Reddy  is  honest.  III.  Reddy  is\ndishonest. IV. Officer are usually honest.\n\n1. Only I follows\n\n2. Only I and II follows\n\n3. Only II follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I and II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S8",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "logically follow  from the given statements,  disregarding  commonly  known  facts.  Statements  (a)  All  parks  are\n\n roads (b) Some roads are mall. Conclusions I. All malls are roads. II. All malls are parks. III. Some parks are malls.\nIV. No park is a mall.\n\n1. Only I follows\n\n2. Only II and III follows\n\n3. Only II or III follows\n\n4. Either I or IV follows\n\n5. None follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II and III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II or III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or IV follows",
+        "isCorrect": false
+      },
+      {
+        "text": "None follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "S9. The question contains some statements followed by some conclusions.Decide which of the given conclusions",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S10",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements (a) All\nshares are debentures. (b) No debenture is an equity. Conclusions I. No equity is a share. II. Some debentures are\nshares. III. No share is an equity.\n\n1. Only I follows\n\n2. Only II follows\n\n3. All follow\n\n4. Only III follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "All follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "S11.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S12",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements Some\nship are boats. All boats are submarines. Some submarines are yatches. Conclusions I. Some yatches are boats. II.\nSome submarines are boats. III. Some submarines are ships. IV. Some yatches are ships.\n\n1. All follow\n\n2. Only II and III follows\n\n3. Only III follows",
+    "options": [
+      {
+        "text": "All follow",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II and III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S14",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\nmarbles are pens. Some pens are dogs. Some dogs are doors. Conclusions: I. Some doors are pens. II. Some dogs\nare marbles. III. Some marbles are doors.\n\n1. All follow.\n\n2. Only II follows.\n\n3. Only I follows.\n\n4. Only III follows.\n\n5. None follows",
+    "options": [
+      {
+        "text": "All follow.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "None follows",
+        "isCorrect": false
+      },
+      {
+        "text": "S15. In the question the symbols @, #, %, $ and H are used with the following meaning : 'P $ Q' means 'P is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S16",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "Q'. \"P # Q means 'P is neither smaller than nor equal to Q' ''P % Q' means 'P is not smaller than Q' 'P $ Q' means\n\"P is neither greater than nor equal to Q' 'P^Q' means 'P is neither greater than nor smaller than Q' Now assume\nthe given statements to be true and find which out of the two conclusions I and II is/are definitely true. Statements:\nI % R, C ^ I, C % E Conclusions: I. C % R II. R @ E\n\n1. Only conclusion I is true\n\n2. Only conclusion II is true true\n\n3. Either c onclusion I or II is\n\n4. Neither conclusion I nor conclusions II is true\n\n5. Both I and II are true",
+    "options": [
+      {
+        "text": "Only conclusion I is true",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II is true true",
+        "isCorrect": false
+      },
+      {
+        "text": "Either c onclusion I or II is",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither conclusion I nor conclusions II is true",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are true",
+        "isCorrect": false
+      },
+      {
+        "text": "S17. In the question the symbols @, % , $, # and * are used with the following meaning: 'P $ Q' means 'P is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S18",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "greater than Q' 'P * Q' means 'P is neither smaller than nor greater than Q' 'P # Q' means \"P is neither greater than\nnor equal to Q' 'P % Q' means 'P is not smaller than Q'. 'P @ Q' means 'P is neither smaller than nor equal to Q'.\nNow  assuming  the  statements  to  be  true,  find  which  of  the  two  conclusions  I  and  II  is/are  definitely  true.\nStatements: W @ M, J # M, M * Y Conclusions: I. Y * W II. Y @ J\n\n1. Only conclusion I is true\n\n2. Only conclusion II is true\n\n3. Either conclusion I or II is true\n\n4. Neither conclusion I nor II is true\n\n5. Both conclusions I and II are true",
+    "options": [
+      {
+        "text": "Only conclusion I is true",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II is true",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or II is true",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither conclusion I nor II is true",
+        "isCorrect": false
+      },
+      {
+        "text": "Both conclusions I and II are true",
+        "isCorrect": false
+      },
+      {
+        "text": "S19. In the question symbols *, @, %, $ and # are used with the following meaning : 'P $ Q' means 'P is not",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S20",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\nrabbits are deers. No deer is a lion. All elephants are lions. Conclusions: I. No rabbit is lion. II. No elephant is\ndeer. III. Some elephants are rabbits.\n\n1. All follow\n\n2. Only II follows\n\n3. Either I or II follow\n\n4. Only II and III follows\n\n5. None of these",
+    "options": [
+      {
+        "text": "All follow",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II and III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "S21.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S22",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions  logically  follow  from  the  given  statements,  disregarding  commonly  known  facts.  Statements:  All\nducks are pigeons. All pigeons are crows. Conclusions: I. Some crows are ducks. II. Some crows are pigeons.\n\n1. Only conclusion I follows.\n\n2. Only conclusion II follows.\n\n3. Either I or II follows.\n\n4. Neither I nor II follows.\n\n5. Both I a nd II follow",
+    "options": [
+      {
+        "text": "Only conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I a nd II follow.",
+        "isCorrect": false
+      },
+      {
+        "text": "S23.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S24",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\nboys are trees. Some trees are jungles. Some jungles are fruits. Conclusions: I. Some fruits are trees. II. Some trees\nare boys. III. Some jungles are boys.\n\n1. None follows\n\n2. Only I follows\n\n3. Only III follow\n\n4. Only II follows\n\n5. All follow",
+    "options": [
+      {
+        "text": "None follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "All follow",
+        "isCorrect": false
+      },
+      {
+        "text": "S25.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S26",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\nbuses are houses. All houses are taxis. All rickshaws are taxis. Conclusions: I. Some rickshaws are houses. II.\nSome taxis are houses. III. Some taxis are buses.\n\n1. None follows\n\n2. Only I follows\n\n3. Only II follows\n\n4. Only II and III follow\n\n5. All follow",
+    "options": [
+      {
+        "text": "None follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II and III follow",
+        "isCorrect": false
+      },
+      {
+        "text": "All follow",
+        "isCorrect": false
+      },
+      {
+        "text": "S27.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S28",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\ndisciplines are preachers. All preachers are saints. Some saints are not disciples. Conclusions: I. Some saints are\ndisciples. II. All disciples are saints. III. All preachers are disciples. IV. No Saint is disciples.\n\n1. No follows\n\n2. Only I follows\n\n3. Only I and III follow\n\n4. Only II and III follow\n\n5. All follow",
+    "options": [
+      {
+        "text": "No follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I and III follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II and III follow",
+        "isCorrect": false
+      },
+      {
+        "text": "All follow",
+        "isCorrect": false
+      },
+      {
+        "text": "S29.  The  question  contains  some  statements  followed  by  some  conclusions.  Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S30",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "greater than B. A $ B means A is neither smaller nor equal to B. A ? B means A is neither smaller nor greater than\nB A * B means A is neither greater nor equal to B. A @ B means A is not smaller than B. Now assume the given\nstatements to be true and find which out of the two conclusions I and II is/are definitely true. Statements: K # T,\nD $ F, T * F Conclusions: I. K * D II.D $ T\n\n1. Only conclusion I is true\n\n2. Only conclusion II is true true\n\n3. Either conclusion I or II is\n\n4. Neither conclusion I nor II is true\n\n5. Both conclusions I and II are true",
+    "options": [
+      {
+        "text": "Only conclusion I is true",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II is true true",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or II is",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither conclusion I nor II is true",
+        "isCorrect": false
+      },
+      {
+        "text": "Both conclusions I and II are true",
+        "isCorrect": false
+      },
+      {
+        "text": "S31. In the question certain symbols are used with the following meaning: 'P ^ Q' means 'P is greater than Q'. \"P",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S32",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions  logically  follow  from  the  given  statements,  disregarding  commonly  known  facts.  Statements:  No\npaper is pen. No pen is pencil. All erasers are papers. Conclusions: I. Some papers are erasers. II. No pencil are\neraser. III. No pen is eraser. IV. ALL papers are erasers.\n\n1. All follows\n\n2. Only I and II follows\n\n3. Only I, II and III follows\n\n4. Only II and III follows\n\n5. None of these",
+    "options": [
+      {
+        "text": "All follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I and II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I, II and III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II and III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "S33.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S34",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: All rings\nare birds. Some birds are cages. All cages are kites. Conclusions: I. All kites are cages. II. Some kites are rings.\nIII. Some birds are kites.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Only III follows\n\n4. Only I and II follow\n\n5. None of these",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only III follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I and II follow",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "S35.  The  question  contains  some  statements  followed  by  some  conclusions.Decide  which  of  the  given",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S36",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "conclusions logically follow from the given statements, disregarding commonly known facts. Statements: Some\nfarmers are landlords. All landlords are labours. Some labours are merchants. Conclusions: I. Some labours are\nfarmers. II. Some merchants are farmers. III. Some merchants are landlords. IV. Some landlords are farmers.\n\n1. None follow\n\n2. Only IV follow\n\n3. Only I follow\n\n4. Both I and IV follows\n\n5. All follow",
+    "options": [
+      {
+        "text": "None follow",
+        "isCorrect": true
+      },
+      {
+        "text": "Only IV follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and IV follows",
+        "isCorrect": false
+      },
+      {
+        "text": "All follow",
+        "isCorrect": false
+      },
+      {
+        "text": "S37.  In  the  question  a  statement  is  followed  by  some  courses  of  action  .  A  course  of  action  is  a  step  or",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S38",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: America attacked Iraq despite Security Council's\nadvice not to do so. Big powers like America are defying the world body off and on. Courses of Action : I. A group\nof countries should warn USA and take military action if response is not positive. II. The UNO should be either\nrevamped or disbanded.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Either I or II follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S39",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s)  of  action  logically  follows  for  pursuing.  Statement:  India  ranks  fifth  in  the  world  in  potential  water\nresources. Notwithstanding, there is shortage of water for consumption and irrigation in almost every part of the\ncountry. Courses of Action : I. We must tend to our water resources like rivers, lakes, ponds, wells, tanks etc. II.\nWe must harvest rainwater over 70% of which runs off wastefully.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Either I or II follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S40",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: The gulf between the rich and the poor is increasing\nin our country. Courses of Action : I. This is one of the features of free market economy which is a part of our\nmixed economy. None can help it. II. The government must work earnestly to improve the economic condition of\nthe poor.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Either I or II follows",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follows",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S42",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement : 'Despite family planning programmes, the rate of\ngrowth of population in our country is the highest in the world. We are likely to achieve the dubious distinction of\nbeing the most populated country in the world, by 2045' - a survey. Courses of Action : I. The family planning\nprogrammes should be abandoned. II. Those who have more than two children should be forced disincentives like\nmore tax etc.\n\n1. Only I follows\n\n2. Only II follows\n\n3. Either I or II follows\n\n4. Neither I nor II follows\n\n5. Both I and II follow",
+    "options": [
+      {
+        "text": "Only I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II follow.",
+        "isCorrect": false
+      },
+      {
+        "text": "S43. The question is followed by two arguments numbered I and II. You have to decide which of the arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S44",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Statement : Should firecrackers be completely banned in\nIndia?  Arguments  :  I.  Yes,firecrackers  cause  a  lot  of  air  pollution  and  noise  pollution.  II.No,this  will  render\nthousands of people working in this industry jobless.\n\n1. Only argument I is strong.\n\n2. Only argument II is strong.\n\n3. Either I or II is strong",
+    "options": [
+      {
+        "text": "Only argument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S46",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Statement: Some people feel that the rural areas are the only\npotential markets of the future. Arguments: I. Yes, the demand of goods and services has stagnated in the cities.\nII. No, rural areas will take a long time to develop before they can become a potential market.\n\n1. Only argument I is strong.\n\n2. Only argument II is strong.\n\n3. Either I or II is strong.\n\n4. Neither I nor II is strong.\n\n5. Both I and II are strong",
+    "options": [
+      {
+        "text": "Only argument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are strong",
+        "isCorrect": false
+      },
+      {
+        "text": "S47. The question is followed by two arguments numbered I and II. You have to decide which of the arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S48",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Statement: Should the oil companies be allowed to fix the\nprice of petroleum products depending on market conditions? Arguments : I. Yes, this is the only way to make the\noil  companies  commercially  viable.  II.  No,  this  will  put  additional  burden  on  the  retail  prices  of  essential\ncommodities and will cause lot of hardships to the masses.\n\n1. Only argument I is strong.\n\n2. Only argument II is strong\n\n3. Either I or II is strong.\n\n4. Neither I nor II is strong.\n\n5. Both I and II are strong",
+    "options": [
+      {
+        "text": "Only argument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "S49. The question is followed by two arguments numbered I and II. You have to decide which of the arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S50",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit. Statements: Science is a sort of new agency comparable in principle to other news agencies. But this news\nagency  gives  us  information  which  is  reliable  to  an  extraordinary  high  degree  due  to  elaborate  techniques  of\nverification and its capacity to survive centuries. So science should be read with as much interest as we read news.\nAssumptions : I. Science encourages investigative spirit. II. People read news out of interest.\n\n1. Only assumption I is implicit\n\n2. Only assumption II is implicit\n\n3. Both assumption I an d II are implicit.\n\n4. Neither assumption I or II is implicit",
+    "options": [
+      {
+        "text": "Only assumption I is implicit",
+        "isCorrect": true
+      },
+      {
+        "text": "Only assumption II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Both assumption I an d II are implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither assumption I or II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "S51. The passage is followed by two inferences which may or may not be drawn from the facts stated in the",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S52",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "passage. You have to examine each inference separately in the context of the passage and decide upon its degree\nof truth or falsity. Statements : The serious accident in which a person was run down by a car yesterday has again\nfocused attention on the most unsatisfactory state of roads. Inferences: I. The accident that occurred was fatal. II.\nSeveral accidents have so far taken place because of unsatisfactory state of roads.\n\n1. Inference I follows.\n\n2. Only inference II follow",
+    "options": [
+      {
+        "text": "Inference I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only inference II follow.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S53",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit. Statements: \"Please engage more workers on the job to avoid the delay\", Managing Director tells the\nSupervisor. Assumptions: I. Delay is inevitable in most jobs. II. Output will increase with more number of workers\non the job.\n\n1. Only assumption I is implicit\n\n2. Only assumption II is implicit\n\n3. Both assumption I an d II are implicit\n\n4. Neither assumption I nor II is implicit",
+    "options": [
+      {
+        "text": "Only assumption I is implicit",
+        "isCorrect": true
+      },
+      {
+        "text": "Only assumption II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Both assumption I an d II are implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither assumption I nor II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "S54. The question contains a statement followed by two Assumptions I and II. Find out which assumption(s) is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S55",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit.  Statements:  The  government  has  decided  to  reduce  the  army  deployed  at  India-Pakistan  border.\nAssumptions: I. The relations between India and Pakistan have improved. II. Troops had been deployed at the\nIndo-Pak borders.\n\n1. Only assumption I is implicit\n\n2. Only assumption II is implicit\n\n3. Both assumption I an d II are implicit\n\n4. Neither assumption I nor II is implicit",
+    "options": [
+      {
+        "text": "Only assumption I is implicit",
+        "isCorrect": true
+      },
+      {
+        "text": "Only assumption II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Both assumption I an d II are implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither assumption I nor II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "S56. The question contains a statement followed by two Assumptions I and II. Find out which assumption(s) is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S57",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "phones are best in voice clarity and multiplicity of functions' - an advertisement in Paper A. Conclusions : I. Paper\nA has a wide circulation. II.People look for voice clarity and multiplicity of functions in a mobile phone.\n\n1. Conclusion I follows\n\n2. Conclusion II follows\n\n3. Both the conclusion I and II follow\n\n4. Either conclusion I or II follows\n\n5. Neither conclusion I nor II follows",
+    "options": [
+      {
+        "text": "Conclusion I follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Both the conclusion I and II follow",
+        "isCorrect": false
+      },
+      {
+        "text": "Either conclusion I or II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither conclusion I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "S58. Study the statement(s) and the conclusions and select the correct option. Statement : Tamarind is a typical",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S60",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "qualification for this job is graduation .However the candidates who have appeared for the final year of graduation\ncan also apply. I. All candidates who have yet to graduate will be there in the list of selected candidates. II. All\ncandidates having graduation as their minimum qualification will be there in the list of selected candidates.\n\n1. Only conclusion one follows\n\n2. Only conclusion II follows\n\n3. Both the conclusion I and II follows\n\n4. Neither I nor II follows",
+    "options": [
+      {
+        "text": "Only conclusion one follows",
+        "isCorrect": true
+      },
+      {
+        "text": "Only conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Both the conclusion I and II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "S61. Study the statement(s) and the conclusions and select the correct option. Statement: Many Non Government",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S62",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "of technology many umpiring decisions in cricket matches are wrong. Conlcusions: I. Umpires do not take the\nhelp of the third umpire often. II. With the current rules, one cannot conclude how long the game of cricket will\ncontinue to suffer like this.\n\n1. Conclusion I follows.\n\n2. Conclusion II follows\n\n4. Neither conclusion I nor II follows\n\n5. Both conclusion I and II follows.\n\n3. Either Conclusion I or II follows",
+    "options": [
+      {
+        "text": "Conclusion I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclusion II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither conclusion I nor II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "Both conclusion I and II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either Conclusion I or II follows",
+        "isCorrect": false
+      },
+      {
+        "text": "S63. Study the statement(s) and the conclusions and select the correct option. Statement : Nearly 25% of drivers",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S65",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "everywhere he is in chains.\" Aristotle. Conclusions : (a) All men are in chains. (b) No one is a slave in the eyes of\nGod. (c) There are so many restrictions on man's movement. (d) God has created all people equal but society\nimposes so many political, social, religious and economic restrictions on them. (e) Man has so many chains of\nthought.\n\n1. conclusion a\n\n2. conclusion b\n\n3. conclusion c",
+    "options": [
+      {
+        "text": "conclusion a",
+        "isCorrect": true
+      },
+      {
+        "text": "conclusion b",
+        "isCorrect": false
+      },
+      {
+        "text": "conclusion c",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S66",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: A large number of students studying in municipal\nschools could not pass the Xth std., Board examinations causing frustraction among the students and their parents.\nCourses of action: I. The municipal authority should immediately fill up the teachers' vacancies in the municipal\nschools. II. The municipal authority should close down some of their schools and concentrate their attention on\nthe remaining schools to improve the condition.\n\n1. Only course of action I follows.\n\n4. Neither course of action I nor II follows.\n\n2. Only course of action II follows.\n\n5. Both courses of action follows.\n\n3. Either course of action I or II follows",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Neither course of action I nor II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both courses of action follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either course of action I or II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "S67.  In  the  question  a  statement  is  followed  by  some  courses  of  action  .  A  course  of  action  is  a  step  or",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S69",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: There has been a significant drop in the water level\nof all the lakes supplying water to the city. Courses of action: I. The water supply authority should impose a partial\ncut in supply to tackle the situation. II. The government should appeal to all the residents through mass media for\nminimal use of water.\n\n1. Only course of action I follows.\n\n2. Only course of action II follows.\n\n3. Either course of action I or II follows",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either course of action I or II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S70",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s)  of  action logically  follows  for  pursuing.  Statement:  One  of  the  problems  facing  the  food  processing\nindustry is the irregular supply of raw material. The producers of raw material are not getting a reasonable price.\nCourses of action: I. The Government should regulate the supply of raw material to other industries also. II. The\nGovernment should announce an attractive package to ensure regular supply of raw material for food processing\nindustry.\n\n1. Only course of action I follows.\n\n2. Only course of action II follows.\n\n3. Either course of action I or II follows",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either course of action I or II follows.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S71",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: The chairman stressed the need for making education\nsystem more flexible and regretted that the curriculum has not been revised in keeping with the pace of the changes\ntaking place. Courses of action: I. Curriculum should be reviewed and revised periodically. II. System of education\nshould be made more flexible.\n\n1. Only course of action I follows.\n\n3. Neither course of action I nor II follows.\n\n2. Only course of action II follows.\n\n4. Both courses of action follows",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Neither course of action I nor II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both courses of action follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "S72.  In  the  question  a  statement  is  followed  by  some  courses  of  action  .  A  course  of  action  is  a  step  or",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S73",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "administrative decisions to be taken for improvement, follow-up, or further action in regard to the problem, policy,\netc.You  have  to  assume  everything  in  the  statement  to  be  true  and  then  decide  which  of  the  given  suggested\ncourse(s) of action logically follows for pursuing. Statement: The district administration has agreed to provide\nnecessary infrastructural facilities to the proposed NRI-funded Trust's project of supply of clean water to city 'Z'.\nCourses  of  action:  I.  The  district  administration  should  provide  necessary  land  to  the  trust  by  completing  due\nformalities. II. The district administration should facilitate obtaining electricity and other permission to the trust.\n\n1. Only course of action I follows.\n\n4. Neither course of action I nor II follows.\n\n2. Only course of action II follows.\n\n5. Both courses of action follows.\n\n3. Either course of action I or II follows",
+    "options": [
+      {
+        "text": "Only course of action I follows.",
+        "isCorrect": true
+      },
+      {
+        "text": "Neither course of action I nor II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only course of action II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both courses of action follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either course of action I or II follows.",
+        "isCorrect": false
+      },
+      {
+        "text": "S74.  In  the  question  a  statement  is  followed  by  some  courses  of  action  .  A  course  of  action  is  a  step  or",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S75",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Should India develop a national water grid including all rivers\nof the country ? Arguments: I. No, it is not feasible because we do not have technological knowledge. II. Yes,\nbecause where there is shortage of water ,it can be helped by channelised water flowing.\n\n1. Only agrument I is strong.\n\n2. Only agrument II is strong.\n\n3. Either I or II is strong",
+    "options": [
+      {
+        "text": "Only agrument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only agrument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S77",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is  a  strong  argument  and  which  is  a  weak  argument.  Should  India  produce  sophisticated  nuclear  weapons  ?\nArguments: I. Yes,India's enemies are improving their own weapons. II. No, it will be contrary to our policy to\nmaintain peace in the world.\n\n1. Only agrument I is strong.\n\n2. Only argument II is strong.\n\n3. Either I or II is strong.\n\n4. Neither I nor II is strong.\n\n5. Both I and II are strong",
+    "options": [
+      {
+        "text": "Only agrument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "S78. The question is followed by two arguments numbered I and II. You have to decide which of the arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S79",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Should the retirement age of all government employees in\nIndia be made 55 years ? Arguments: I. Yes, this will help government to offer employment to youth at lower cost\nand  with  higher  productivity.  II.  No,  the  Government  will  be  deprived  of  the  expertise  of  the  experienced\nemployees and this will have adverse effect on productivity.\n\n1. Only argument I is strong.\n\n2. Only argument II is strong.\n\n3. Either I or II is strong.\n\n4. Neither I nor II is strong.\n\n5. Both I and II are strong",
+    "options": [
+      {
+        "text": "Only argument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I and II are strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "S80. The question is followed by two arguments numbered I and II. You have to decide which of the arguments",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S81",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is a strong argument and which is a weak argument. Should the admission to professional courses in India be given\nonly on merit without any concession to any particular group of students? Arguments: I. Yes, this will improve\nthe quality of the professionals as they will be able to complete the courses successfully. II. No, this will keep\nlarge number of socially and economically backward students out of the reach of the professional courses.\n\n1. Only argument I is strong.\n\n2. Only argument II is strong.\n\n3. Either I or II is strong.\n\n4. Neither I nor II is strong.\n\n5. Both I a nd II are strong",
+    "options": [
+      {
+        "text": "Only argument I is strong.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only argument II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either I or II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither I nor II is strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both I a nd II are strong.",
+        "isCorrect": false
+      },
+      {
+        "text": "S82.  Question  is  followed  by  four  arguments  numbered  I,  II,  III  and  IV.  You  have  to  decide  which  of  the",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S83",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "argument(s) is forceful and to what degree. Should trade unions be banned ? Arguments: X. Yes, as they create a\nlot of problem for industrialists. Y. No, as they take care of the rights of the labour working in the industries.\n\n1. Argument 'X' is forceful\n\n2. Argument 'Y' is forceful.\n\n3. Neither 'X' nor 'Y' are forceful",
+    "options": [
+      {
+        "text": "Argument 'X' is forceful",
+        "isCorrect": true
+      },
+      {
+        "text": "Argument 'Y' is forceful.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither 'X' nor 'Y' are forceful.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S85",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "argument(s) is forceful and to what degree. Should smoking be prohibited ? Arguments: X. Yes, it is wrong to\nsmoke away millions worth of good money. Y. No, it will throw thousands of workers in the tobacco industry out\nof employment.\n\n1. Argument 'X' is forceful\n\n2. Argument 'Y' is forceful.\n\n3. Neither 'X' nor 'Y' are forceful",
+    "options": [
+      {
+        "text": "Argument 'X' is forceful",
+        "isCorrect": true
+      },
+      {
+        "text": "Argument 'Y' is forceful.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither 'X' nor 'Y' are forceful.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S86",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit. Statement: Salary cannot be the only criteria for deciding a person's potential Assumptions: I. Persons\nwith equal potential are not necessarily paid equally. II. Salary of a person is not linked only with the potential\n\n1. Only Assumption I is implicit.\n\n2. Only Assumpt ion II is implicit.\n\n3. Either Assumption I or II is implicit",
+    "options": [
+      {
+        "text": "Only Assumption I is implicit.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only Assumpt ion II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either Assumption I or II is implicit.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S87",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is implicit. Statement: The civic authority has decided that all the factories located inside the city limit will be\nshifted outside to reduce the level of environmental pollution in the city. Assumptions: I. The pollution level in\nthe  city  in  future  may  reduce  after  these  factories  are  shifted  outside  the  city  limit.  II.  Enough  usable  land  is\navailable outside the city limit for these factories. III. Many of these factories may shift to some other smaller town\nto remain profitable.\n\n1. Only I is implicit.\n\n2. Only I and II are implicit.\n\n3. Only II is and implicit",
+    "options": [
+      {
+        "text": "Only I is implicit.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only I and II are implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Only II is and implicit.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S88",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is implicit. Statement: India's economic growth has come at a terrible price of increased industrial and vehicular\npollution. Assumptions: I. Pollution is a part of industrial society. II. Indian economic growth is based on only\nindustrial growth. III. A country desires economic growth with manageable side effects.\n\n1. Only I is implicit\n\n2. Only II is implicit\n\n3. Only I and III are implicit",
+    "options": [
+      {
+        "text": "Only I is implicit",
+        "isCorrect": true
+      },
+      {
+        "text": "Only II is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "Only I and III are implicit",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S90",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is implicit. Statement: The telephone company informed the subscribers through a notification that those who do\nnot pay their bills by the due date will be charged penalty for every defaulting day. Assumptions: I. Majority of\nthe people may pay their bills by the due date to avoid penalty. II. The money collected as penalty may set off the\nlosses due to delayed payment III. People generally pay heed to such notices.\n\n1. II and III are implicit\n\n2. I and II are implicit\n\n3. None of these is implicit\n\n4. I and III are implicit\n\n5. All are implicit",
+    "options": [
+      {
+        "text": "II and III are implicit",
+        "isCorrect": true
+      },
+      {
+        "text": "I and II are implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these is implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "I and III are implicit",
+        "isCorrect": false
+      },
+      {
+        "text": "All are implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "S91. The question contains a statement followed by two Assumptions I and II. Find out which assumption(s) is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S92",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit.  Statement:  The  government  has  instructed  all  the  premier  institutes  offering  professional  courses  to\nreduce the fees by 50 percent and increase the number of students. Assumptions: I. These institutes may be able\nto continue providing quality education with less fees and more students. II. The institutes may continue charging\nmore fees to provide quality education.\n\n1. Only Assumption I is implicit.\n\n2. Only Assumption II is implicit.\n\n3. Either Assumption I or II is implicit.\n\n4. Neither Assumption I nor II is implicit.\n\n5. Both Assumptions I and II are implicit",
+    "options": [
+      {
+        "text": "Only Assumption I is implicit.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only Assumption II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either Assumption I or II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither Assumption I nor II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both Assumptions I and II are implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "S93. The question contains a statement followed by two Assumptions I and II. Find out which assumption(s) is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S94",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "implicit. Statement: 'Please do not wait for me, I may be late, start taking lunch as soon as the guests arrive.' - a\nmessage from a Director of a Company to his Office managers. Assumptions: I. Keeping guests waiting is not\ndesirable. II.Lunch may not be ready in time.\n\n1. Only Assumption I is implicit.\n\n2. Only Assumption II is implicit.\n\n3. Either Assumption I or II is implicit.\n\n4. Neither Assumption I nor II is implicit.\n\n5. Both Assumptions I and II are implicit",
+    "options": [
+      {
+        "text": "Only Assumption I is implicit.",
+        "isCorrect": true
+      },
+      {
+        "text": "Only Assumption II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Either Assumption I or II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Neither Assumption I nor II is implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "Both Assumptions I and II are implicit.",
+        "isCorrect": false
+      },
+      {
+        "text": "S95. The question contains a statement followed by two Assumptions I and II. Find out which assumption(s) is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "3.S96",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A. Only I is true\n\nB. Only II is true",
+    "options": [
+      {
+        "text": "S97. Refer to the symbols and their corresponding meanings. The given signs denote the following operations",
+        "isCorrect": true
+      },
+      {
+        "text": "S98. Refer to the symbols and their corresponding meanings. The given signs denote the following operations",
+        "isCorrect": false
+      },
+      {
+        "text": "S99. Statements P>S, S@T, P#R Conclusions I.S%R II.P@T",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q13",
+    "section": "Logical Sequence",
+    "topic": "Logical Sequence",
+    "question": "Judgment [Logical Sequence]\n\n1. 4, 1, 5, 2, 3\n\n2. 4, 1, 5, 3, 2",
+    "options": [
+      {
+        "text": "4, 1, 5, 2, 3",
+        "isCorrect": true
+      },
+      {
+        "text": "4, 1, 5, 3, 2",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q19",
+    "section": "Coding-Decoding",
+    "topic": "Coding-Decoding",
+    "question": "1. %\n\n2.\n\n3. $\n\n4. #\n\n5. ?",
+    "options": [
+      {
+        "text": "%",
+        "isCorrect": true
+      },
+      {
+        "text": "3. $",
+        "isCorrect": false
+      },
+      {
+        "text": "#",
+        "isCorrect": false
+      },
+      {
+        "text": "?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q22",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Gold\n\n2. Life\n\n3. Hope",
+    "options": [
+      {
+        "text": "Gold",
+        "isCorrect": true
+      },
+      {
+        "text": "Life",
+        "isCorrect": false
+      },
+      {
+        "text": "Hope",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q26",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "a) 30\n\nb) 18\n\nc) 22\n\nd) 28\n\ne) None of these\n\nf) Cannot be determined",
+    "options": [
+      {
+        "text": "30",
+        "isCorrect": true
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "22",
+        "isCorrect": false
+      },
+      {
+        "text": "28",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q27",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "a) 8\n\nb) 16\n\nc) 10\n\nd) 18\n\ne) None of these\n\nf) Cannot be determined",
+    "options": [
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q31",
+    "section": "Coding-Decoding",
+    "topic": "Coding-Decoding",
+    "question": "the same language?  [Coding-Decoding]\n\nA. 20\n\nB. 25",
+    "options": [
+      {
+        "text": "3 Additional Practice Questions",
+        "isCorrect": true
+      },
+      {
+        "text": "S1. The question shows a pair of words in which the first is related to the second in some way. It is followed by",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S2",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "a single word which bears a similar relation to one of the given alternatives. Find the correct alternative to complete\nthe analogy. Dividend: Shares :: ? : Debenture\n\n1. Bonus\n\n2. Gift Voucher\n\n3. Profit\n\n4. Interest",
+    "options": [
+      {
+        "text": "Bonus",
+        "isCorrect": true
+      },
+      {
+        "text": "Gift Voucher",
+        "isCorrect": false
+      },
+      {
+        "text": "Profit",
+        "isCorrect": false
+      },
+      {
+        "text": "Interest",
+        "isCorrect": false
+      },
+      {
+        "text": "S3. The question shows a pair of words in which the first is related to the second in some way. It is followed by",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S4",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "a single word which bears a similar relation to one of the given alternatives. Find the correct alternative to complete\nthe analogy. Electrical Engineers : Grid :: Cosmologists : ?\n\n1. Group\n\n2. Faculty\n\n3. Galaxy\n\n4. Syndicate",
+    "options": [
+      {
+        "text": "Group",
+        "isCorrect": true
+      },
+      {
+        "text": "Faculty",
+        "isCorrect": false
+      },
+      {
+        "text": "Galaxy",
+        "isCorrect": false
+      },
+      {
+        "text": "Syndicate",
+        "isCorrect": false
+      },
+      {
+        "text": "S5. The question shows a pair of words which are related to each other in some way.Select that pair that expresses",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S6",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "the relationship that is most similar to the given pair. Abduct : Kidnap :: ?\n\n1. Pilfer : Steal\n\n2. Derail : Further",
+    "options": [
+      {
+        "text": "Pilfer : Steal",
+        "isCorrect": true
+      },
+      {
+        "text": "Derail : Further",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S7",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "the given options. Conductor : Orchestra : Symphony\n\n1. Judge : Convict : Justice\n\n2. Player : Opponent : Game\n\n3. Author : Book : Magazine\n\n4. Teacher : Class : Lesson",
+    "options": [
+      {
+        "text": "Judge : Convict : Justice",
+        "isCorrect": true
+      },
+      {
+        "text": "Player : Opponent : Game",
+        "isCorrect": false
+      },
+      {
+        "text": "Author : Book : Magazine",
+        "isCorrect": false
+      },
+      {
+        "text": "Teacher : Class : Lesson",
+        "isCorrect": false
+      },
+      {
+        "text": "S8. The question shows a pair of words in which the first is related to the second in some way.It is followed by",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S10",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Polygon : Perimeter :: ?\n\n1. Triangle : Angles\n\n2. Circle : Circumference\n\n3. Semi- circle : Arc\n\n4. Square : Area",
+    "options": [
+      {
+        "text": "Triangle : Angles",
+        "isCorrect": true
+      },
+      {
+        "text": "Circle : Circumference",
+        "isCorrect": false
+      },
+      {
+        "text": "Semi- circle : Arc",
+        "isCorrect": false
+      },
+      {
+        "text": "Square : Area",
+        "isCorrect": false
+      },
+      {
+        "text": "S11.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S12",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Income Tax : Direct :: ?\n\n1. Import : Custom Duty\n\n2. Sale Tax : Indirect",
+    "options": [
+      {
+        "text": "Import : Custom Duty",
+        "isCorrect": true
+      },
+      {
+        "text": "Sale Tax : Indirect",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S13",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "Corn as …… is related to Books.\n\n1. Library\n\n2. Pile",
+    "options": [
+      {
+        "text": "Library",
+        "isCorrect": true
+      },
+      {
+        "text": "Pile",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S14",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "Altruism what Host is to ……\n\n1. Hostage\n\n2. Hospitality\n\n3. Service\n\n4. Welcome",
+    "options": [
+      {
+        "text": "Hostage",
+        "isCorrect": true
+      },
+      {
+        "text": "Hospitality",
+        "isCorrect": false
+      },
+      {
+        "text": "Service",
+        "isCorrect": false
+      },
+      {
+        "text": "Welcome",
+        "isCorrect": false
+      },
+      {
+        "text": "S15. Read the question statement and select the correct option from the given alternatives. Umbrella is to Rain",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S16",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "underlying them by choosing the right option. Website : CD : Book\n\n1. They are modern storehouses\n\n2. They guide us in moral values\n\n3. They can be subscribed\n\n4. They are sources of specific information",
+    "options": [
+      {
+        "text": "They are modern storehouses",
+        "isCorrect": true
+      },
+      {
+        "text": "They guide us in moral values",
+        "isCorrect": false
+      },
+      {
+        "text": "They can be subscribed",
+        "isCorrect": false
+      },
+      {
+        "text": "They are sources of specific information",
+        "isCorrect": false
+      },
+      {
+        "text": "S17. The question shows three words, which are analogous to one another in some way. Detect the analogy",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S18",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Appeal: Refusal :: ?\n\n1. Obesity: Over- eating\n\n2. Deny : Affirmation\n\n3. Try : Failure",
+    "options": [
+      {
+        "text": "Obesity: Over- eating",
+        "isCorrect": true
+      },
+      {
+        "text": "Deny : Affirmation",
+        "isCorrect": false
+      },
+      {
+        "text": "Try : Failure",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S19",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Vandalism: Property :: ?\n\n1. Implication: Crime\n\n2. Embezzlement: Fraud\n\n3. Perjury: Testimony",
+    "options": [
+      {
+        "text": "Implication: Crime",
+        "isCorrect": true
+      },
+      {
+        "text": "Embezzlement: Fraud",
+        "isCorrect": false
+      },
+      {
+        "text": "Perjury: Testimony",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S20",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Pain : Misery :: ?\n\n1. Disease : Poverty\n\n2. Despair : Loneliness\n\n3. Ignorance: Confusion",
+    "options": [
+      {
+        "text": "Disease : Poverty",
+        "isCorrect": true
+      },
+      {
+        "text": "Despair : Loneliness",
+        "isCorrect": false
+      },
+      {
+        "text": "Ignorance: Confusion",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S22",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Trilogy : Novel :: ?\n\n1. Rice : Husk\n\n2. Milk : Cream\n\n3. Fabric: Weaving\n\n4. Gun : Cartridge\n\n5. Serial : Episode",
+    "options": [
+      {
+        "text": "Rice : Husk",
+        "isCorrect": true
+      },
+      {
+        "text": "Milk : Cream",
+        "isCorrect": false
+      },
+      {
+        "text": "Fabric: Weaving",
+        "isCorrect": false
+      },
+      {
+        "text": "Gun : Cartridge",
+        "isCorrect": false
+      },
+      {
+        "text": "Serial : Episode",
+        "isCorrect": false
+      },
+      {
+        "text": "S23.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S24",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Grain : Field :: ?\n\n1. Patient : Hospital\n\n2. Children : School\n\n3. Steel : Workshop\n\n4. Movie : Picture",
+    "options": [
+      {
+        "text": "Patient : Hospital",
+        "isCorrect": true
+      },
+      {
+        "text": "Children : School",
+        "isCorrect": false
+      },
+      {
+        "text": "Steel : Workshop",
+        "isCorrect": false
+      },
+      {
+        "text": "Movie : Picture",
+        "isCorrect": false
+      },
+      {
+        "text": "S25.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S26",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Prodigious : Meagre\n\n1. Sleep : Relaxation\n\n2. Handsome : Beautiful",
+    "options": [
+      {
+        "text": "Sleep : Relaxation",
+        "isCorrect": true
+      },
+      {
+        "text": "Handsome : Beautiful",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S28",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "a single word which bears a similar relation to one of the given alternatives. Find the correct alternative to complete\nthe analogy. Book: Library :: Animal : ?\n\n1. Domestic\n\n2. Hunter\n\n3. Wild\n\n4. Zoo",
+    "options": [
+      {
+        "text": "Domestic",
+        "isCorrect": true
+      },
+      {
+        "text": "Hunter",
+        "isCorrect": false
+      },
+      {
+        "text": "Wild",
+        "isCorrect": false
+      },
+      {
+        "text": "Zoo",
+        "isCorrect": false
+      },
+      {
+        "text": "S29.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S30",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Myth : Legendary :: ?\n\n1. Sermon : Lengthy\n\n2. Epic : Comic",
+    "options": [
+      {
+        "text": "Sermon : Lengthy",
+        "isCorrect": true
+      },
+      {
+        "text": "Epic : Comic",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S31",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Manager : Office :: ?\n\n1. Doctor : Patient\n\n2. Curator : Museum",
+    "options": [
+      {
+        "text": "Doctor : Patient",
+        "isCorrect": true
+      },
+      {
+        "text": "Curator : Museum",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S32",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Refine : Style :: ?\n\n1. Paint : Wall\n\n2. Compose : Song\n\n3. Author : Book\n\n4. Retouch : Photograp h",
+    "options": [
+      {
+        "text": "Paint : Wall",
+        "isCorrect": true
+      },
+      {
+        "text": "Compose : Song",
+        "isCorrect": false
+      },
+      {
+        "text": "Author : Book",
+        "isCorrect": false
+      },
+      {
+        "text": "Retouch : Photograp h",
+        "isCorrect": false
+      },
+      {
+        "text": "S33.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S34",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "expresses the relationship that is most similar to the given pair. Joke : Laugh :: ?\n\n1. Human : Relation\n\n2. Gluttony : Food\n\n3. Pill : Headache\n\n4. Cracker : Explosion",
+    "options": [
+      {
+        "text": "Human : Relation",
+        "isCorrect": true
+      },
+      {
+        "text": "Gluttony : Food",
+        "isCorrect": false
+      },
+      {
+        "text": "Pill : Headache",
+        "isCorrect": false
+      },
+      {
+        "text": "Cracker : Explosion",
+        "isCorrect": false
+      },
+      {
+        "text": "S35.  The  question  shows  a  pair  of  words  which  are  related  to  each  other  in  some  way.Select  that  pair  that",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S36",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "related to NUMEROLOGY in the same way as ASTRONOMY is related to\n\n1. Science\n\n2. Astrology",
+    "options": [
+      {
+        "text": "Science",
+        "isCorrect": true
+      },
+      {
+        "text": "Astrology",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S37",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Crave\n\n2. REQUEST is related Option 2 : Reject\n\n3. to DEMAND Option 3 : Respond\n\n4. in the same way as WISH is related to Option 4 : Reply",
+    "options": [
+      {
+        "text": "Crave",
+        "isCorrect": true
+      },
+      {
+        "text": "REQUEST is related Option 2 : Reject",
+        "isCorrect": false
+      },
+      {
+        "text": "to DEMAND Option 3 : Respond",
+        "isCorrect": false
+      },
+      {
+        "text": "in the same way as WISH is related to Option 4 : Reply",
+        "isCorrect": false
+      },
+      {
+        "text": "S38. Read the question statement and select the correct option from the given alternatives. CHURN is related to",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S40",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. X-ray\n\n2. Telephone\n\n3. Radio\n\n4. Computer\n\n5. Television",
+    "options": [
+      {
+        "text": "X-ray",
+        "isCorrect": true
+      },
+      {
+        "text": "Telephone",
+        "isCorrect": false
+      },
+      {
+        "text": "Radio",
+        "isCorrect": false
+      },
+      {
+        "text": "Computer",
+        "isCorrect": false
+      },
+      {
+        "text": "Television",
+        "isCorrect": false
+      },
+      {
+        "text": "S41. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S42",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Security Council\n\n2. ICJ\n\n3. General Assembly\n\n4. Secretariat\n\n5. UNESCO",
+    "options": [
+      {
+        "text": "Security Council",
+        "isCorrect": true
+      },
+      {
+        "text": "ICJ",
+        "isCorrect": false
+      },
+      {
+        "text": "General Assembly",
+        "isCorrect": false
+      },
+      {
+        "text": "Secretariat",
+        "isCorrect": false
+      },
+      {
+        "text": "UNESCO",
+        "isCorrect": false
+      },
+      {
+        "text": "S43. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S44",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Thyroid\n\n2. Prostate\n\n3. Pituitary",
+    "options": [
+      {
+        "text": "Thyroid",
+        "isCorrect": true
+      },
+      {
+        "text": "Prostate",
+        "isCorrect": false
+      },
+      {
+        "text": "Pituitary",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S46",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Mutation\n\n2. Will\n\n3. Registry\n\n4. Deed",
+    "options": [
+      {
+        "text": "Mutation",
+        "isCorrect": true
+      },
+      {
+        "text": "Will",
+        "isCorrect": false
+      },
+      {
+        "text": "Registry",
+        "isCorrect": false
+      },
+      {
+        "text": "Deed",
+        "isCorrect": false
+      },
+      {
+        "text": "S47. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S48",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Molar\n\n2. Canine\n\n3. Enamel\n\n4. Incisors",
+    "options": [
+      {
+        "text": "Molar",
+        "isCorrect": true
+      },
+      {
+        "text": "Canine",
+        "isCorrect": false
+      },
+      {
+        "text": "Enamel",
+        "isCorrect": false
+      },
+      {
+        "text": "Incisors",
+        "isCorrect": false
+      },
+      {
+        "text": "S49. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S50",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Noisy : Menagerie\n\n2. Slender : Gossamer\n\n3. Clean : Oven\n\n4. Sharp : Thistle\n\n5. Ripe : Cherry",
+    "options": [
+      {
+        "text": "Noisy : Menagerie",
+        "isCorrect": true
+      },
+      {
+        "text": "Slender : Gossamer",
+        "isCorrect": false
+      },
+      {
+        "text": "Clean : Oven",
+        "isCorrect": false
+      },
+      {
+        "text": "Sharp : Thistle",
+        "isCorrect": false
+      },
+      {
+        "text": "Ripe : Cherry",
+        "isCorrect": false
+      },
+      {
+        "text": "S51. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S52",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Tiger\n\n2. Leopard\n\n3. Fox\n\n4. Wildcat\n\n5. Cougar",
+    "options": [
+      {
+        "text": "Tiger",
+        "isCorrect": true
+      },
+      {
+        "text": "Leopard",
+        "isCorrect": false
+      },
+      {
+        "text": "Fox",
+        "isCorrect": false
+      },
+      {
+        "text": "Wildcat",
+        "isCorrect": false
+      },
+      {
+        "text": "Cougar",
+        "isCorrect": false
+      },
+      {
+        "text": "S53. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S54",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Parallelism\n\n2. Analogy\n\n3. Similar\n\n4. Likeness\n\n5. Distinct",
+    "options": [
+      {
+        "text": "Parallelism",
+        "isCorrect": true
+      },
+      {
+        "text": "Analogy",
+        "isCorrect": false
+      },
+      {
+        "text": "Similar",
+        "isCorrect": false
+      },
+      {
+        "text": "Likeness",
+        "isCorrect": false
+      },
+      {
+        "text": "Distinct",
+        "isCorrect": false
+      },
+      {
+        "text": "S55. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S56",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Africa\n\n2. Australia\n\n3. Asia",
+    "options": [
+      {
+        "text": "Africa",
+        "isCorrect": true
+      },
+      {
+        "text": "Australia",
+        "isCorrect": false
+      },
+      {
+        "text": "Asia",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S58",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Cubic metres\n\n2. Cubic centimetre\n\n3. Litres\n\n4. Gallons\n\n5. Square metres",
+    "options": [
+      {
+        "text": "Cubic metres",
+        "isCorrect": true
+      },
+      {
+        "text": "Cubic centimetre",
+        "isCorrect": false
+      },
+      {
+        "text": "Litres",
+        "isCorrect": false
+      },
+      {
+        "text": "Gallons",
+        "isCorrect": false
+      },
+      {
+        "text": "Square metres",
+        "isCorrect": false
+      },
+      {
+        "text": "S59. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S60",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Prosperous\n\n2. Well- heeled\n\n3. Wealthy\n\n4. Poor\n\n5. Comfortable",
+    "options": [
+      {
+        "text": "Prosperous",
+        "isCorrect": true
+      },
+      {
+        "text": "Well- heeled",
+        "isCorrect": false
+      },
+      {
+        "text": "Wealthy",
+        "isCorrect": false
+      },
+      {
+        "text": "Poor",
+        "isCorrect": false
+      },
+      {
+        "text": "Comfortable",
+        "isCorrect": false
+      },
+      {
+        "text": "S61. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S62",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Mean\n\n2. Proud\n\n3. Miserable",
+    "options": [
+      {
+        "text": "Mean",
+        "isCorrect": true
+      },
+      {
+        "text": "Proud",
+        "isCorrect": false
+      },
+      {
+        "text": "Miserable",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S64",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Assert\n\n2. Acknowledge\n\n3. Claim\n\n4. Uphold\n\n5. Forswear",
+    "options": [
+      {
+        "text": "Assert",
+        "isCorrect": true
+      },
+      {
+        "text": "Acknowledge",
+        "isCorrect": false
+      },
+      {
+        "text": "Claim",
+        "isCorrect": false
+      },
+      {
+        "text": "Uphold",
+        "isCorrect": false
+      },
+      {
+        "text": "Forswear",
+        "isCorrect": false
+      },
+      {
+        "text": "S65. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S66",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Manifest\n\n2. Conceal\n\n3. Suppress",
+    "options": [
+      {
+        "text": "Manifest",
+        "isCorrect": true
+      },
+      {
+        "text": "Conceal",
+        "isCorrect": false
+      },
+      {
+        "text": "Suppress",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S67",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Dutiful\n\n2. Good\n\n3. Mischievous",
+    "options": [
+      {
+        "text": "Dutiful",
+        "isCorrect": true
+      },
+      {
+        "text": "Good",
+        "isCorrect": false
+      },
+      {
+        "text": "Mischievous",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S68",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Timid\n\n2. Appropriate\n\n3. Commendable\n\n4. Outrageous\n\n5. Decorous",
+    "options": [
+      {
+        "text": "Timid",
+        "isCorrect": true
+      },
+      {
+        "text": "Appropriate",
+        "isCorrect": false
+      },
+      {
+        "text": "Commendable",
+        "isCorrect": false
+      },
+      {
+        "text": "Outrageous",
+        "isCorrect": false
+      },
+      {
+        "text": "Decorous",
+        "isCorrect": false
+      },
+      {
+        "text": "S69. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S70",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. Solitary\n\n2. Lone\n\n3. Companionable\n\n4. Single\n\n5. Secluded",
+    "options": [
+      {
+        "text": "Solitary",
+        "isCorrect": true
+      },
+      {
+        "text": "Lone",
+        "isCorrect": false
+      },
+      {
+        "text": "Companionable",
+        "isCorrect": false
+      },
+      {
+        "text": "Single",
+        "isCorrect": false
+      },
+      {
+        "text": "Secluded",
+        "isCorrect": false
+      },
+      {
+        "text": "S71. Choose the right answer. From the given choices select the odd man out:",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S72",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 225 : 3365\n\n2. 144 : 3032",
+    "options": [
+      {
+        "text": "225 : 3365",
+        "isCorrect": true
+      },
+      {
+        "text": "144 : 3032",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S73",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "that bears an analogy similar to the main words. 21:51:15\n\n1. 21:31:51\n\n2. 21:36:41",
+    "options": [
+      {
+        "text": "21:31:51",
+        "isCorrect": true
+      },
+      {
+        "text": "21:36:41",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S74",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "that bears an analogy similar to the main words. 264 : 275 : 385\n\n1. 145 : 253 : 325\n\n2. 143 : 235 : 246",
+    "options": [
+      {
+        "text": "145 : 253 : 325",
+        "isCorrect": true
+      },
+      {
+        "text": "143 : 235 : 246",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S75",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. ADG\n\n2. BEH\n\n3. SUT",
+    "options": [
+      {
+        "text": "ADG",
+        "isCorrect": true
+      },
+      {
+        "text": "BEH",
+        "isCorrect": false
+      },
+      {
+        "text": "SUT",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S77",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. XGEZ\n\n2. PCAQ\n\n3. LKIN\n\n4. DWUF",
+    "options": [
+      {
+        "text": "XGEZ",
+        "isCorrect": true
+      },
+      {
+        "text": "PCAQ",
+        "isCorrect": false
+      },
+      {
+        "text": "LKIN",
+        "isCorrect": false
+      },
+      {
+        "text": "DWUF",
+        "isCorrect": false
+      },
+      {
+        "text": "S78. Choose the right answer. From the given choices select the odd man out Option",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S79",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 144\n\n2. 168\n\n3. 196\n\n4. 256",
+    "options": [
+      {
+        "text": "144",
+        "isCorrect": true
+      },
+      {
+        "text": "168",
+        "isCorrect": false
+      },
+      {
+        "text": "196",
+        "isCorrect": false
+      },
+      {
+        "text": "256",
+        "isCorrect": false
+      },
+      {
+        "text": "S80. Choose the right answer. From the given choices select the odd man out",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S81",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 9 - 3\n\n2. 1/2 - 1/8",
+    "options": [
+      {
+        "text": "9 - 3",
+        "isCorrect": true
+      },
+      {
+        "text": "1/2 - 1/8",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S82",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 24 - 51\n\n2. 32 - 13\n\n3. 46 - 20\n\n4. 72 - 45",
+    "options": [
+      {
+        "text": "24 - 51",
+        "isCorrect": true
+      },
+      {
+        "text": "32 - 13",
+        "isCorrect": false
+      },
+      {
+        "text": "46 - 20",
+        "isCorrect": false
+      },
+      {
+        "text": "72 - 45",
+        "isCorrect": false
+      },
+      {
+        "text": "S83. Decode the word(s) / pattern given in the question If CONTRIBUTE is written as ETBUIRNTOC, which",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S84",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "RUSH is coded as\n\n1. 3568\n\n2. 3658\n\n3. 3685\n\n4. 3583",
+    "options": [
+      {
+        "text": "3568",
+        "isCorrect": true
+      },
+      {
+        "text": "3658",
+        "isCorrect": false
+      },
+      {
+        "text": "3685",
+        "isCorrect": false
+      },
+      {
+        "text": "3583",
+        "isCorrect": false
+      },
+      {
+        "text": "S85. Decode the word(s) / pattern given in the question If MACHINE is coded as 19 - 7 - 9 - 14 - 15 - 20 - 11,",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S86",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "'SIT PIT MIT' means 'RIT QIT LIT' and FIT ZIT PIT means EIT AIT OIT. What does DIT JIT KIT stand for in\nthat code language ?\n\n1. CIT KIT JIT\n\n2. BIT CIT JIT\n\n3. RIT LIT PIT\n\n4. LIT RIT MIT",
+    "options": [
+      {
+        "text": "CIT KIT JIT",
+        "isCorrect": true
+      },
+      {
+        "text": "BIT CIT JIT",
+        "isCorrect": false
+      },
+      {
+        "text": "RIT LIT PIT",
+        "isCorrect": false
+      },
+      {
+        "text": "LIT RIT MIT",
+        "isCorrect": false
+      },
+      {
+        "text": "S87. Decode the word(s) / pattern given in the question If STUDENT is coded as RUTE DOS, which word",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S88",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "made by 37265 ?\n\n1. TRICK\n\n2. BLEAK",
+    "options": [
+      {
+        "text": "TRICK",
+        "isCorrect": true
+      },
+      {
+        "text": "BLEAK",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S90",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "2. LPWA\n\n3. QNLA\n\n4. WKPA PAQM",
+    "options": [
+      {
+        "text": "LPWA",
+        "isCorrect": true
+      },
+      {
+        "text": "QNLA",
+        "isCorrect": false
+      },
+      {
+        "text": "WKPA PAQM",
+        "isCorrect": false
+      },
+      {
+        "text": "S91. Select the right option from the given alternatives MOQ : TUX :: ACE:?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S92",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. CIFL\n\n2. LCIF",
+    "options": [
+      {
+        "text": "CIFL",
+        "isCorrect": true
+      },
+      {
+        "text": "LCIF",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S93",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. RMMEUS : SUMMER\n\n2. SPRING : GNIRPS\n\n3. HEAVEN : GOD\n\n4. KNIFE :BLADE",
+    "options": [
+      {
+        "text": "RMMEUS : SUMMER",
+        "isCorrect": true
+      },
+      {
+        "text": "SPRING : GNIRPS",
+        "isCorrect": false
+      },
+      {
+        "text": "HEAVEN : GOD",
+        "isCorrect": false
+      },
+      {
+        "text": "KNIFE :BLADE",
+        "isCorrect": false
+      },
+      {
+        "text": "S94. Select the right option from the given alternatives FACE: HACE :: BACE :?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S95",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. EMK : IRP\n\n2. KME : NPH",
+    "options": [
+      {
+        "text": "EMK : IRP",
+        "isCorrect": true
+      },
+      {
+        "text": "KME : NPH",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S97",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. QJMPU\n\n2. QJJPU\n\n3. QMMPU\n\n4. QMJPU",
+    "options": [
+      {
+        "text": "QJMPU",
+        "isCorrect": true
+      },
+      {
+        "text": "QJJPU",
+        "isCorrect": false
+      },
+      {
+        "text": "QMMPU",
+        "isCorrect": false
+      },
+      {
+        "text": "QMJPU",
+        "isCorrect": false
+      },
+      {
+        "text": "S98. Select the right option from the given alternatives 5: 124 :: 7 :?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S99",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 246\n\n2. 642\n\n3. 467\n\n4. 681",
+    "options": [
+      {
+        "text": "246",
+        "isCorrect": true
+      },
+      {
+        "text": "642",
+        "isCorrect": false
+      },
+      {
+        "text": "467",
+        "isCorrect": false
+      },
+      {
+        "text": "681",
+        "isCorrect": false
+      },
+      {
+        "text": "S100. Choose the right answer. From the given choices select the odd man out",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S101",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. aaAA eeFF\n\n2. ppQQ uuVV\n\n3. llMM qqRR\n\n4. rrss wwXX\n\n5. ooPP ttUU",
+    "options": [
+      {
+        "text": "aaAA eeFF",
+        "isCorrect": true
+      },
+      {
+        "text": "ppQQ uuVV",
+        "isCorrect": false
+      },
+      {
+        "text": "llMM qqRR",
+        "isCorrect": false
+      },
+      {
+        "text": "rrss wwXX",
+        "isCorrect": false
+      },
+      {
+        "text": "ooPP ttUU",
+        "isCorrect": false
+      },
+      {
+        "text": "S102. Choose the right answer. From the given choices select the odd man out",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S103",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 24\n\n2. 12\n\n3. 36\n\n4. 27\n\n5. 48",
+    "options": [
+      {
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "36",
+        "isCorrect": false
+      },
+      {
+        "text": "27",
+        "isCorrect": false
+      },
+      {
+        "text": "48",
+        "isCorrect": false
+      },
+      {
+        "text": "S104. Choose the right answer. From the given choices select the odd man out",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S105",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 120\n\n2. 122",
+    "options": [
+      {
+        "text": "120",
+        "isCorrect": true
+      },
+      {
+        "text": "122",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S106",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 33\n\n2. 37",
+    "options": [
+      {
+        "text": "33",
+        "isCorrect": true
+      },
+      {
+        "text": "37",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S107",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 6\n\n2. 4",
+    "options": [
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S108",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 11\n\n2. 12",
+    "options": [
+      {
+        "text": "11",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S110",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. UR\n\n2. RU\n\n3. PU\n\n4. UP",
+    "options": [
+      {
+        "text": "UR",
+        "isCorrect": true
+      },
+      {
+        "text": "RU",
+        "isCorrect": false
+      },
+      {
+        "text": "PU",
+        "isCorrect": false
+      },
+      {
+        "text": "UP",
+        "isCorrect": false
+      },
+      {
+        "text": "S111. Select the right option from the given alternatives ROM : PMK:: SET: ?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S112",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. BFUYLP\n\n2. FBYUPL\n\n3. FYBULP\n\n4. BUFLYP",
+    "options": [
+      {
+        "text": "BFUYLP",
+        "isCorrect": true
+      },
+      {
+        "text": "FBYUPL",
+        "isCorrect": false
+      },
+      {
+        "text": "FYBULP",
+        "isCorrect": false
+      },
+      {
+        "text": "BUFLYP",
+        "isCorrect": false
+      },
+      {
+        "text": "S113. Select the right option from the given alternatives JIH : WVU :: GFE : ?",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S114",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. EIKC\n\n2. ETKC",
+    "options": [
+      {
+        "text": "EIKC",
+        "isCorrect": true
+      },
+      {
+        "text": "ETKC",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S115",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 246\n\n2. 268",
+    "options": [
+      {
+        "text": "246",
+        "isCorrect": true
+      },
+      {
+        "text": "268",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S117",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. BD\n\n2. FL\n\n3. JS\n\n4. KV",
+    "options": [
+      {
+        "text": "BD",
+        "isCorrect": true
+      },
+      {
+        "text": "FL",
+        "isCorrect": false
+      },
+      {
+        "text": "JS",
+        "isCorrect": false
+      },
+      {
+        "text": "KV",
+        "isCorrect": false
+      },
+      {
+        "text": "S118. Choose the right answer. From the given choices select the odd man out",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S119",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 121\n\n2. 169",
+    "options": [
+      {
+        "text": "121",
+        "isCorrect": true
+      },
+      {
+        "text": "169",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S120",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "2. TMNU\n\n3. MJIN\n\n4. PLKQ LDCM",
+    "options": [
+      {
+        "text": "TMNU",
+        "isCorrect": true
+      },
+      {
+        "text": "MJIN",
+        "isCorrect": false
+      },
+      {
+        "text": "PLKQ LDCM",
+        "isCorrect": false
+      },
+      {
+        "text": "S121. Decode the word(s) / pattern given in the question In a certain code language if the word \"PERMIT\" is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S122",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "coded as IOUMDT, then how will the word BUSINESS be coded ?\n\n1. FUEIDEQS\n\n2. EUVIQEVS",
+    "options": [
+      {
+        "text": "FUEIDEQS",
+        "isCorrect": true
+      },
+      {
+        "text": "EUVIQEVS",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S124",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is coded as 46720, then \"oxen\" is coded as\n\n1. 1623\n\n2. 1520",
+    "options": [
+      {
+        "text": "1623",
+        "isCorrect": true
+      },
+      {
+        "text": "1520",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S125",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is the wife of my father's son. Brothers and sisters I have none.\" At whose portrait was Harsh looking?\n\n1. His son\n\n2. His cousin\n\n3. His uncle",
+    "options": [
+      {
+        "text": "His son",
+        "isCorrect": true
+      },
+      {
+        "text": "His cousin",
+        "isCorrect": false
+      },
+      {
+        "text": "His uncle",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S126",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "of the grandson of my mother\". How is Anil related to the girl?\n\n1. Father\n\n2. Grandfather",
+    "options": [
+      {
+        "text": "Father",
+        "isCorrect": true
+      },
+      {
+        "text": "Grandfather",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S127",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "left and found that the man was his relative. The man was the husband of the sister of his mother. How is the man\nrelated to the boy?\n\n1. Uncle\n\n2. Nephew",
+    "options": [
+      {
+        "text": "Uncle",
+        "isCorrect": true
+      },
+      {
+        "text": "Nephew",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S128",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "daughter D. E is the mother of A. C is married and has one son. E is the dauther-in-law of B. How is A related to\nB?\n\n1. Uncle\n\n2. Grandson",
+    "options": [
+      {
+        "text": "Uncle",
+        "isCorrect": true
+      },
+      {
+        "text": "Grandson",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S129",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "nephew. D is A's cousin but not brother of C. A's father has one sibling only.\n\n1. Sister\n\n2. Father",
+    "options": [
+      {
+        "text": "Sister",
+        "isCorrect": true
+      },
+      {
+        "text": "Father",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S131",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "point. Siddharth goes towards the east covering 4 km. Murali proceeds towards the west for 3 km. Siddharth tuns\nleft and covers 4 km and Murali turns to the right to cover 4 km. Now what will be the distance between Siddharth\nand Murali?\n\n1. 14 km\n\n2. 6 m\n\n3. 8 km\n\n4. 7 km",
+    "options": [
+      {
+        "text": "14 km",
+        "isCorrect": true
+      },
+      {
+        "text": "6 m",
+        "isCorrect": false
+      },
+      {
+        "text": "8 km",
+        "isCorrect": false
+      },
+      {
+        "text": "7 km",
+        "isCorrect": false
+      },
+      {
+        "text": "S132. Select the right option from the given alternatives A, B, C, D and E are sitting on a bench. A is sitting next",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S133",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "Tarun, Arun, Varun and Karun. Rita did not dance with Tarun or Varun, Gita knew only disco dance and Arun\nand Varun did not know disco. Mita and Vaun are bitter enemies and won't dance with each other. Given a choice,\nArun won't dance with Mita. Karun's partner is Gita. Who was Mita's dance partner?\n\n1. Tarun\n\n2. Arun\n\n3. Karun\n\n4. Varun",
+    "options": [
+      {
+        "text": "Tarun",
+        "isCorrect": true
+      },
+      {
+        "text": "Arun",
+        "isCorrect": false
+      },
+      {
+        "text": "Karun",
+        "isCorrect": false
+      },
+      {
+        "text": "Varun",
+        "isCorrect": false
+      },
+      {
+        "text": "S134. Select the right option from the given alternatives My friend and I started simultaneously towards each",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S136",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "kms away. She turns left, at 90 and 0 walks 8 kms to point C, where she turns left again at 90 and walks 5 kms to\npoint D. At D she turns left at 90 degree and walks for 8 kms to point E.What is the distance between A and E?\n\n1. 2\n\n2. 3",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S137",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "beach was the youngest daughter of the brother-in-law of my friend's mother.\" How is the girl related to Seema's\nfriend?\n\n1. Niece\n\n2. Friend",
+    "options": [
+      {
+        "text": "Niece",
+        "isCorrect": true
+      },
+      {
+        "text": "Friend",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S138",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "mother of B, A @ B means A is sister of B, then how is B related to X in X $ K # A @ B?\n\n1. Grandson\n\n2. Grand- daughter\n\n3. Nephew\n\n4. Data Inadequate",
+    "options": [
+      {
+        "text": "Grandson",
+        "isCorrect": true
+      },
+      {
+        "text": "Grand- daughter",
+        "isCorrect": false
+      },
+      {
+        "text": "Nephew",
+        "isCorrect": false
+      },
+      {
+        "text": "Data Inadequate",
+        "isCorrect": false
+      },
+      {
+        "text": "S139.  Select  the  right  option  from  the  given  alternatives  Introducing  Sarita,  Meena,  said,  \"She  is  the  only",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S140",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "only child of my father,\" How is Arvind's wife related to that girl?\n\n1. Daughter\n\n2. Mother\n\n3. Aunt",
+    "options": [
+      {
+        "text": "Daughter",
+        "isCorrect": true
+      },
+      {
+        "text": "Mother",
+        "isCorrect": false
+      },
+      {
+        "text": "Aunt",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S141",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is the brother of C. How is A related to B?\n\n1. Brother\n\n2. Son\n\n3. Father",
+    "options": [
+      {
+        "text": "Brother",
+        "isCorrect": true
+      },
+      {
+        "text": "Son",
+        "isCorrect": false
+      },
+      {
+        "text": "Father",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S143",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "Deepak. Rajeesh is father of Ramesh, the only brother of Deepak. How is Saroj related to Deepak?\n\n1. Mother-in-law\n\n2. Aunt\n\n3. Wife\n\n4. Mother\n\n5. None of these",
+    "options": [
+      {
+        "text": "Mother-in-law",
+        "isCorrect": true
+      },
+      {
+        "text": "Aunt",
+        "isCorrect": false
+      },
+      {
+        "text": "Wife",
+        "isCorrect": false
+      },
+      {
+        "text": "Mother",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "S144. Select the right option from the given alternatives Kalyani is mother-in-law of Veena who is Sister-in- law",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S145",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "is the Brother of my wife'. How is the lady related to the man?\n\n1. Mother's sister\n\n2. Grandmother\n\n3. Mother- in-law",
+    "options": [
+      {
+        "text": "Mother's sister",
+        "isCorrect": true
+      },
+      {
+        "text": "Grandmother",
+        "isCorrect": false
+      },
+      {
+        "text": "Mother- in-law",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S146",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "wife's brother\". How is Neelam related to the wife of Mohit?\n\n1. Aunt\n\n2. Mother- in-law\n\n3. Sister",
+    "options": [
+      {
+        "text": "Aunt",
+        "isCorrect": true
+      },
+      {
+        "text": "Mother- in-law",
+        "isCorrect": false
+      },
+      {
+        "text": "Sister",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S147",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "\"She is the wife of my son's only brother.\" How is the lady related to Mr. Ahluwalia?\n\n1. Daughter\n\n2. Daughter-in-law\n\n3. Sister-in- law",
+    "options": [
+      {
+        "text": "Daughter",
+        "isCorrect": true
+      },
+      {
+        "text": "Daughter-in-law",
+        "isCorrect": false
+      },
+      {
+        "text": "Sister-in- law",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S149",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "brother is the brother of my wife.\" How is the lady related to the man?\n\n1. Mother's sister\n\n2. Grandmother\n\n3. Mother- in-law\n\n4. None of these",
+    "options": [
+      {
+        "text": "Mother's sister",
+        "isCorrect": true
+      },
+      {
+        "text": "Grandmother",
+        "isCorrect": false
+      },
+      {
+        "text": "Mother- in-law",
+        "isCorrect": false
+      },
+      {
+        "text": "None of these",
+        "isCorrect": false
+      },
+      {
+        "text": "S150. Select the right option from the given alternatives A girl introduced a boy as the son of the daughter of the",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S151",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "other from two places 100 m apart. After walking 30 m. Bhavika turns left and goes 10m, then she turns right and\ngoes 20 m and then turns right again and comes back to the road on which she had started walking. If both Bhavika\nand Sunaina walk with the same speed, what is the distance between them at this point of time?\n\n1. 70 metres\n\n2. 40 metres",
+    "options": [
+      {
+        "text": "70 metres",
+        "isCorrect": true
+      },
+      {
+        "text": "40 metres",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S152",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "sister of A's wife. How is B related to A?\n\n1. Sister\n\n2. Sister- in-law",
+    "options": [
+      {
+        "text": "Sister",
+        "isCorrect": true
+      },
+      {
+        "text": "Sister- in-law",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S153",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "to me?\n\n1. Brother\n\n2. Uncle",
+    "options": [
+      {
+        "text": "Brother",
+        "isCorrect": true
+      },
+      {
+        "text": "Uncle",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S155",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "distance of 2 kms, then turned left and covered a distance of 10 km. In the end I was moving towards the north.\nInitially, what direction was I moving in?\n\n1. North\n\n2. South\n\n3. South- West\n\n4. North- East",
+    "options": [
+      {
+        "text": "North",
+        "isCorrect": true
+      },
+      {
+        "text": "South",
+        "isCorrect": false
+      },
+      {
+        "text": "South- West",
+        "isCorrect": false
+      },
+      {
+        "text": "North- East",
+        "isCorrect": false
+      },
+      {
+        "text": "S156. Select the right option from the given alternatives A person travels 12 km in tne southward direction and",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S157",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "in what direction will the hour hand point?\n\n1. North- West\n\n2. South- East\n\n3. North- East\n\n4. North",
+    "options": [
+      {
+        "text": "North- West",
+        "isCorrect": true
+      },
+      {
+        "text": "South- East",
+        "isCorrect": false
+      },
+      {
+        "text": "North- East",
+        "isCorrect": false
+      },
+      {
+        "text": "North",
+        "isCorrect": false
+      },
+      {
+        "text": "S158. Select the right option from the given alternatives If all directions are changed in the manner that north",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S159",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "son's daughter to me?\n\n1. Aunt\n\n2. Niece",
+    "options": [
+      {
+        "text": "Aunt",
+        "isCorrect": true
+      },
+      {
+        "text": "Niece",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S161",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "only son\".How is Leela related to Ram ?\n\n1. Aunt\n\n2. Daughter\n\n3. Mother\n\n4. Sister",
+    "options": [
+      {
+        "text": "Aunt",
+        "isCorrect": true
+      },
+      {
+        "text": "Daughter",
+        "isCorrect": false
+      },
+      {
+        "text": "Mother",
+        "isCorrect": false
+      },
+      {
+        "text": "Sister",
+        "isCorrect": false
+      },
+      {
+        "text": "S162. Select the right option from the given alternatives Pointing to a man, a woman said, \"He is the only son",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S163",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "the daughter of 'T' and S / T means that 'S' is the son of 'T'.What will M+J/K means`?\n\n1. K' is the father of 'M'\n\n2. M' is the grand daughter",
+    "options": [
+      {
+        "text": "K' is the father of 'M'",
+        "isCorrect": true
+      },
+      {
+        "text": "M' is the grand daughter",
+        "isCorrect": false
+      },
+      {
+        "text": "S164. 5, 11, 19, 29, ……",
+        "isCorrect": false
+      },
+      {
+        "text": "S165. Pick the odd man out.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S166",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A. IFPCAY\n\nB. IYFPCA",
+    "options": [
+      {
+        "text": "S167. If DEED is coded as 4554, then DICE is coded as:",
+        "isCorrect": true
+      },
+      {
+        "text": "S168. AZP : ZAR :: TXK : ?",
+        "isCorrect": false
+      },
+      {
+        "text": "S169. If MATH can be coded as RFYM, what is the code for PHYSICS in that language?",
+        "isCorrect": false
+      },
+      {
+        "text": "S170. Introducing a man, a woman said, “His wife is the only daughter of my father. “How is the man related o",
+        "isCorrect": false
+      },
+      {
+        "text": "S171. Problem Question: How many years has John served in XYZ Co.? Statements: I. The age of retirement in",
+        "isCorrect": false
+      },
+      {
+        "text": "S172. Excessive amounts of mercury in drinking water, associated with certain types of industrial pollution have",
+        "isCorrect": false
+      },
+      {
+        "text": "S173.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S174",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "lithium, potassium and sodium, which will have the lowest ionization energy? Statements: I) Cesiumhas the largest\nsize. II) The size of sodium lies between potassium and lithium.\n\nA. Statement I alone is sufficient\n\nB. Statement II alone is sufficient\n\nC. Both statements put together are sufficient\n\nD. Both the statements even put together are not sufficient\n\nE. Either of the statements is sufficient",
+    "options": [
+      {
+        "text": "S175. A17R : D12P :: G7N: ?",
+        "isCorrect": true
+      },
+      {
+        "text": "S176. Pick the odd man out",
+        "isCorrect": false
+      },
+      {
+        "text": "S177. LRY : DJQ :: HNT :?",
+        "isCorrect": false
+      },
+      {
+        "text": "S178. ADBC : EHFG :: ILJK : ?",
+        "isCorrect": false
+      },
+      {
+        "text": "S179. AIE : FNJ :: KSO : ?",
+        "isCorrect": false
+      },
+      {
+        "text": "S180. If A*B and B/C, then",
+        "isCorrect": false
+      },
+      {
+        "text": "S181. If northwest becomes north, northeast becomes east and so on, what will southwest become?",
+        "isCorrect": false
+      },
+      {
+        "text": "S182. Problem Question : A stick is broken into three parts of unequal length. What is the length of the shortest",
+        "isCorrect": false
+      },
+      {
+        "text": "S183. Social scientists have found thatpeople who mary young are seldom prepared for marital roles. Also the",
+        "isCorrect": false
+      },
+      {
+        "text": "S184.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S186",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "written as?\n\nA. STUDSTNE\n\nB. STNEDUTS",
+    "options": [
+      {
+        "text": "S187. 3, 7, 13, 21, …..",
+        "isCorrect": true
+      },
+      {
+        "text": "S188. From the given choices select the odd one out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S189. 865:532:976:",
+        "isCorrect": false
+      },
+      {
+        "text": "S190. From the given choices select the odd one out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S191. P is the son-in-law of S. Tand Q are the children of P. M is the mother of T. How is M related to S?",
+        "isCorrect": false
+      },
+      {
+        "text": "S192. If North-West becomes East and North-East becomes South and so on, then what does East become?",
+        "isCorrect": false
+      },
+      {
+        "text": "S193. Problem Question: A recipe for mixed nuts includes only whole peanuts and cashews and calls for a strict",
+        "isCorrect": false
+      },
+      {
+        "text": "S194. Email overload has of –late become a great cause of concern in all organizations. We have reached a stage",
+        "isCorrect": false
+      },
+      {
+        "text": "S195.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S196",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A. MFQZE\n\nB. Q JUDI\n\nC. MEQAE\n\nD. RKVEK",
+    "options": [
+      {
+        "text": "S197. If SIGMA is written as TGJIF, what will be the second letter from the right if ANGLE is written in that",
+        "isCorrect": true
+      },
+      {
+        "text": "S198. 6, 9, ….., 24, 36",
+        "isCorrect": false
+      },
+      {
+        "text": "S199. QPS : TSV :: IHK : ?",
+        "isCorrect": false
+      },
+      {
+        "text": "S200. Q)3, 15, 35, 63, ….",
+        "isCorrect": false
+      },
+      {
+        "text": "S201. 18, 19, 21, 24, ….",
+        "isCorrect": false
+      },
+      {
+        "text": "S202. One morning, Chuck and Garry stand with their back toward each other. If Chuck’s shadow falls exactly",
+        "isCorrect": false
+      },
+      {
+        "text": "S203. Problem Question: In which month does ABC Co. declare dividend on shareholder’s equity each year?",
+        "isCorrect": false
+      },
+      {
+        "text": "S204. Skeptics argue that flying saucers and UFOs that are belived to be guided by extraterrestrial beings or",
+        "isCorrect": false
+      },
+      {
+        "text": "S205.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S206",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A. Statement I alone is sufficient\n\nB. Statement II alone is sufficient\n\nC. Both statements put together are sufficient\n\nD. Both the statements even put together are not sufficient",
+    "options": [
+      {
+        "text": "S207. Choose the odd man out.",
+        "isCorrect": true
+      },
+      {
+        "text": "S208. BA : U :: BC :?",
+        "isCorrect": false
+      },
+      {
+        "text": "S209. 2, 4, 12, 48, ….",
+        "isCorrect": false
+      },
+      {
+        "text": "S210. Pick the odd man out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S211. Pick the odd man out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S212. From the given anagrams select the odd one out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S213. One day, Raja left home and cycled 5 km Southwards, turned left and cycled 2 km and turned left again",
+        "isCorrect": false
+      },
+      {
+        "text": "S214. Problem Question: How many employees work in ABC company? Statements: I.25% of the employees",
+        "isCorrect": false
+      },
+      {
+        "text": "S215. Deepa Mehta’s Fire was under fire from the country’s self-appointed moral police. Their contention was",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S217",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "A. NBYF\n\nB. UFTU\n\nC. SFTS\n\nD. SFRS",
+    "options": [
+      {
+        "text": "S218. JPTR : BHLJ :: OUYW : ?",
+        "isCorrect": true
+      },
+      {
+        "text": "S219. From the given choices select the odd open out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S220. CEGI : JLNP : QSUW : _____________",
+        "isCorrect": false
+      },
+      {
+        "text": "S221. INVITE : JOWJUF :: ATTEND :",
+        "isCorrect": false
+      },
+      {
+        "text": "S222. From the given choices select the odd man out",
+        "isCorrect": false
+      },
+      {
+        "text": "S223. A is the olny son of P.P is B’s mother’s mother-in-law. How is A related to B?",
+        "isCorrect": false
+      },
+      {
+        "text": "S224. Problem Question: Yesterday it rained in Coventry. Did it rain in Manchester? Statements: III. Whenever",
+        "isCorrect": false
+      },
+      {
+        "text": "S225. A man goes to the park and sees a girl who he recognized to be his relative. The girl was the daughter of",
+        "isCorrect": false
+      },
+      {
+        "text": "S226.",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "4.S228",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "SELECTIONS is written in that code?\n\nA. T\n\nB. L\n\nC. C\n\nD. E",
+    "options": [
+      {
+        "text": "S229. Pick the odd man out.",
+        "isCorrect": true
+      },
+      {
+        "text": "S230. If COMPUTER is coded as Gkqlypin, what is the code for SENATE?",
+        "isCorrect": false
+      },
+      {
+        "text": "S231. Pointing to a lady, a man said, “She is the wife of my father’s only son”. How is the man related to the",
+        "isCorrect": false
+      },
+      {
+        "text": "S232. Pointing to a lady, a man said, “She is the daughter of the woman who is the mother of the husband of my",
+        "isCorrect": false
+      },
+      {
+        "text": "S233. From the given choices select the odd man out",
+        "isCorrect": false
+      },
+      {
+        "text": "S234. Problem Question: Yesterday it rained in Coventry. Did it rain in Manchester? Statements: V. Whenever",
+        "isCorrect": false
+      },
+      {
+        "text": "S235. BM : CN :: ? : HS",
+        "isCorrect": false
+      },
+      {
+        "text": "S236. 985 : 874 :: 763 :?",
+        "isCorrect": false
+      },
+      {
+        "text": "S237. If TENNIS is coded as UDOMJR, then CRICKET is coded as:",
+        "isCorrect": false
+      },
+      {
+        "text": "S238. From the given anagrams select the odd one out.",
+        "isCorrect": false
+      },
+      {
+        "text": "S239. If NOBLE is coded as ONBEL, then GRAND is coded as:",
+        "isCorrect": false
+      },
+      {
+        "text": "S240. Pointing to girl child in a photograph, a woman said, “Her mother’s sister is the wife of my son”. How is",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "Q25",
+    "section": "Calendar",
+    "topic": "Calendar",
+    "question": "on the 20th of November of that year.  [Calendar]\n\nA. Tuesday\n\nB. Wednesday",
+    "options": [
+      {
+        "text": "10 degrees",
+        "isCorrect": true
+      },
+      {
+        "text": "15 degrees",
+        "isCorrect": false
+      },
+      {
+        "text": "20 degrees",
+        "isCorrect": false
+      },
+      {
+        "text": "35 degrees",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "5.S1",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 35\n\n2. 38\n\n3. 39\n\n4. 37",
+    "options": [
+      {
+        "text": "35",
+        "isCorrect": true
+      },
+      {
+        "text": "38",
+        "isCorrect": false
+      },
+      {
+        "text": "39",
+        "isCorrect": false
+      },
+      {
+        "text": "37",
+        "isCorrect": false
+      },
+      {
+        "text": "S2. Find the next number in the series 135, 246, 357, 468,_____",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "5.S3",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 252\n\n2. 248\n\n3. 242\n\n4. 256",
+    "options": [
+      {
+        "text": "252",
+        "isCorrect": true
+      },
+      {
+        "text": "248",
+        "isCorrect": false
+      },
+      {
+        "text": "242",
+        "isCorrect": false
+      },
+      {
+        "text": "256",
+        "isCorrect": false
+      },
+      {
+        "text": "S4. Find the next number in the series 3, 12, 48, 192, 768, _____",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "5.S5",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 128\n\n2. 16",
+    "options": [
+      {
+        "text": "128",
+        "isCorrect": true
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "S6. Find the next number in the series 4, 24, 48, 72, 96, _____",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  },
+  {
+    "id": "5.S7",
+    "section": "Unknown",
+    "topic": "Uncategorized",
+    "question": "1. 1680\n\n2. 1800",
+    "options": [
+      {
+        "text": "1680",
+        "isCorrect": true
+      },
+      {
+        "text": "1800",
+        "isCorrect": false
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": "Statement I alone is sufficient, but statement II alone is not sufficient",
+    "directions": null,
+    "needsVisual": false
+  }
+]
